@@ -1,16 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spiegelintervention – Deine Stimme | Analoger Aktivismus</title>
-    <link rel="icon" type="image/ico" href="https://www.bht-berlin.de/favicon.ico">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spiegelintervention und Abstimmung | Analoger Aktivismus</title>
+  <meta name="description" content="Wer entscheidet am Arbeitsplatz? Drei Fragen zur eigenen Stimme im Arbeitsalltag begleiten die Spiegelintervention aus Projektmodul II der BHT Berlin.">
+  <link rel="canonical" href="https://zweifuss950.github.io/bht-transformation/abstimmung.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Analoger Aktivismus">
+  <meta property="og:title" content="Spiegelintervention und Abstimmung | Analoger Aktivismus">
+  <meta property="og:description" content="Wer entscheidet am Arbeitsplatz? Drei Fragen zur eigenen Stimme im Arbeitsalltag begleiten die Spiegelintervention aus Projektmodul II der BHT Berlin.">
+  <meta property="og:url" content="https://zweifuss950.github.io/bht-transformation/abstimmung.html">
+  <meta property="og:image" content="https://zweifuss950.github.io/bht-transformation/assets/social/spiegelintervention.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Spiegelintervention. Fotos von der Herstellung und vom Einsatz des Spiegelplakats.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spiegelintervention und Abstimmung | Analoger Aktivismus">
+  <meta name="twitter:description" content="Wer entscheidet am Arbeitsplatz? Drei Fragen zur eigenen Stimme im Arbeitsalltag begleiten die Spiegelintervention aus Projektmodul II der BHT Berlin.">
+  <meta name="twitter:image" content="https://zweifuss950.github.io/bht-transformation/assets/social/spiegelintervention.jpg">
+  <meta name="twitter:image:alt" content="Spiegelintervention. Fotos von der Herstellung und vom Einsatz des Spiegelplakats.">
+  <link rel="stylesheet" href="style.css?v=df4a65510">
+  <script src="script.js?v=df4a65510" defer></script>
+  <script src="supabase.js" defer></script>
 </head>
 <body>
-
-    <!-- ═══ BHT SVG ILLUSTRATIONSSYSTEM ═══ -->
-    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+<header class="site-header">
+  <div class="frame header-inner">
+    <a class="wordmark" href="./"><span class="wordmark-icon" aria-hidden="true">!</span> Analoger Aktivismus</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hauptmenue" hidden>Menü</button>
+    <nav class="site-nav" id="hauptmenue" aria-label="Hauptnavigation">
+      <a href="./">Projekt</a>
+      <a href="wise2526.html">WiSe 25/26</a>
+      <a href="sose26.html" aria-current="page">SoSe 26</a>
+      <a href="wise2627.html">WiSe 26/27</a>
+    </nav>
+  </div>
+</header>
+<main id="inhalt">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
 
         <!-- Kategorie 1: Köpfe -->
         <symbol id="kopf-07" viewBox="0 0 129.54 151.81">
@@ -91,46 +122,29 @@
         </symbol>
 
     </svg>
+<section class="hero hero-plain">
+  <div class="frame hero-inner">
+    <div class="hero-copy">
+      <h1 class="tape"><span>Spiegel-</span> <span>intervention</span></h1>
+      <p class="hero-intro"><span class="page-context">Abstimmung im Projektmodul II</span>Sieh dich selbst. Was sagt dein Spiegelbild über deine demokratische Haltung?</p>
 
-    <div class="scene"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-
-    <!-- Hero -->
-    <div class="hero" style="min-height:auto; padding:140px 24px 60px;">
-
-        <!-- Dekorative SVGs -->
-        <div class="hero-deco" aria-hidden="true">
-            <svg class="bht-form bht-magenta deco-1" width="150" height="150">
-                <use href="#form-kreis"/>
-            </svg>
-            <svg class="bht-element bht-blue-pale deco-2" width="80" height="120">
-                <use href="#element-fragezeichen"/>
-            </svg>
-            <svg class="bht-form bht-teal deco-3" width="120" height="120">
-                <use href="#form-hexagon"/>
-            </svg>
-        </div>
-
-        <h1>Spiegelintervention</h1>
-        <p class="hero-sub">Sieh dich selbst. Was sagt dein Spiegelbild über deine demokratische Haltung?</p>
     </div>
 
-    <!-- Abstimmungsbereich -->
-    <div class="vote-section" style="padding-top:0;">
+  </div>
+</section>
+<div class="vote-section">
         <div class="vote-inner">
 
             <div class="vote-tally reveal">
-                Bisher abgestimmt: <strong id="totalVotes">–</strong>
+                Bisher abgestimmt: <strong id="totalVotes">&hellip;</strong>
             </div>
             <div id="voted-notice" class="voted-banner" style="display:none;">
-                ✅&nbsp; <span>Du hast abgestimmt.</span>&nbsp; Ergebnisse werden geladen.
+                <span>Du hast abgestimmt.</span>&nbsp; Ergebnisse werden geladen.
             </div>
 
             <div class="poll-container" id="pollContainer">
                 <!-- Frage 1 -->
-                <div class="poll-card reveal">
+                <div class="poll-card reveal" role="group" aria-labelledby="frage-1">
                     <!-- Dekorative Sprechblase -->
                     <div class="poll-card-bubble" aria-hidden="true">
                         <svg class="bht-bubble bht-blue-pale" width="220" height="140">
@@ -138,7 +152,7 @@
                         </svg>
                     </div>
                     <div class="poll-q-num">Frage 01 / 03</div>
-                    <div class="poll-q">Lebst du im Arbeitsalltag demokratische Werte – oder forderst du sie nur von anderen?</div>
+                    <p class="poll-q" id="frage-1">Lebst du im Arbeitsalltag demokratische Werte oder forderst du sie nur von anderen?</p>
                     <div class="poll-options" id="q1-options">
                         <button class="poll-option" data-q="q1" data-a="a" onclick="selectOption(this)">
                             <span class="poll-option-check">✓</span> Ich lebe sie aktiv vor
@@ -178,7 +192,7 @@
                 </div>
 
                 <!-- Frage 2 -->
-                <div class="poll-card reveal">
+                <div class="poll-card reveal" role="group" aria-labelledby="frage-2">
                     <!-- Dekorative Sprechblase -->
                     <div class="poll-card-bubble" aria-hidden="true">
                         <svg class="bht-bubble bht-teal" width="200" height="127">
@@ -186,24 +200,24 @@
                         </svg>
                     </div>
                     <div class="poll-q-num">Frage 02 / 03</div>
-                    <div class="poll-q">Wie oft sprichst du dich im Job konkret für Mitbestimmung oder Transparenz aus?</div>
+                    <p class="poll-q" id="frage-2">Wie oft sprichst du dich im Job konkret für Mitbestimmung oder Transparenz aus?</p>
                     <div class="poll-options" id="q2-options">
                         <button class="poll-option" data-q="q2" data-a="a" onclick="selectOption(this)">
-                            <span class="poll-option-check">✓</span> Regelmäßig – das gehört für mich dazu
+                            <span class="poll-option-check">✓</span> Regelmäßig. Das gehört für mich dazu
                         </button>
                         <button class="poll-option" data-q="q2" data-a="b" onclick="selectOption(this)">
                             <span class="poll-option-check">✓</span> Gelegentlich, wenn es passt
                         </button>
                         <button class="poll-option" data-q="q2" data-a="c" onclick="selectOption(this)">
-                            <span class="poll-option-check">✓</span> Selten – ich halte mich lieber zurück
+                            <span class="poll-option-check">✓</span> Selten. Ich halte mich lieber zurück
                         </button>
                         <button class="poll-option" data-q="q2" data-a="d" onclick="selectOption(this)">
-                            <span class="poll-option-check">✓</span> Nie – das ist nicht meine Aufgabe
+                            <span class="poll-option-check">✓</span> Nie. Das ist nicht meine Aufgabe
                         </button>
                     </div>
                     <div class="result-bar-wrap" id="res-q2" style="display:none; margin-top:24px;">
                         <div class="result-row">
-                            <div class="result-label">Regelmäßig – das gehört für mich dazu</div>
+                            <div class="result-label">Regelmäßig. Das gehört für mich dazu</div>
                             <div class="result-bar-bg"><div class="result-bar-fill" id="bar-q2-a"></div></div>
                             <div class="result-pct" id="pct-q2-a">0%</div>
                         </div>
@@ -213,12 +227,12 @@
                             <div class="result-pct" id="pct-q2-b">0%</div>
                         </div>
                         <div class="result-row">
-                            <div class="result-label">Selten – ich halte mich lieber zurück</div>
+                            <div class="result-label">Selten. Ich halte mich lieber zurück</div>
                             <div class="result-bar-bg"><div class="result-bar-fill" id="bar-q2-c"></div></div>
                             <div class="result-pct" id="pct-q2-c">0%</div>
                         </div>
                         <div class="result-row">
-                            <div class="result-label">Nie – das ist nicht meine Aufgabe</div>
+                            <div class="result-label">Nie. Das ist nicht meine Aufgabe</div>
                             <div class="result-bar-bg"><div class="result-bar-fill" id="bar-q2-d"></div></div>
                             <div class="result-pct" id="pct-q2-d">0%</div>
                         </div>
@@ -226,7 +240,7 @@
                 </div>
 
                 <!-- Frage 3 -->
-                <div class="poll-card reveal">
+                <div class="poll-card reveal" role="group" aria-labelledby="frage-3">
                     <!-- Dekorative Sprechblase -->
                     <div class="poll-card-bubble" aria-hidden="true">
                         <svg class="bht-bubble bht-magenta" width="210" height="134">
@@ -234,7 +248,7 @@
                         </svg>
                     </div>
                     <div class="poll-q-num">Frage 03 / 03</div>
-                    <div class="poll-q">Was hält dich persönlich am meisten davon ab, dich im Job demokratischer zu verhalten?</div>
+                    <p class="poll-q" id="frage-3">Was hält dich persönlich am meisten davon ab, dich im Job demokratischer zu verhalten?</p>
                     <div class="poll-options" id="q3-options">
                         <button class="poll-option" data-q="q3" data-a="a" onclick="selectOption(this)">
                             <span class="poll-option-check">✓</span> Angst vor negativen Konsequenzen
@@ -246,7 +260,7 @@
                             <span class="poll-option-check">✓</span> Es interessiert mich ehrlich gesagt nicht
                         </button>
                         <button class="poll-option" data-q="q3" data-a="d" onclick="selectOption(this)">
-                            <span class="poll-option-check">✓</span> Nichts – ich bin bereits demokratisch aktiv
+                            <span class="poll-option-check">✓</span> Nichts. Ich bin bereits demokratisch aktiv
                         </button>
                     </div>
                     <div class="result-bar-wrap" id="res-q3" style="display:none; margin-top:24px;">
@@ -266,7 +280,7 @@
                             <div class="result-pct" id="pct-q3-c">0%</div>
                         </div>
                         <div class="result-row">
-                            <div class="result-label">Nichts – ich bin bereits demokratisch aktiv</div>
+                            <div class="result-label">Nichts. Ich bin bereits demokratisch aktiv</div>
                             <div class="result-bar-bg"><div class="result-bar-fill" id="bar-q3-d"></div></div>
                             <div class="result-pct" id="pct-q3-d">0%</div>
                         </div>
@@ -283,29 +297,29 @@
                 <svg class="vote-success-kopf bht-green" width="60" height="72" aria-hidden="true">
                     <use href="#kopf-10"/>
                 </svg>
-                <h4>Danke für deine Ehrlichkeit!</h4>
+                <h2 class="vote-success-title">Danke für deine Ehrlichkeit!</h2>
                 <p>Die Ergebnisse sind jetzt sichtbar.</p>
             </div>
 
             <div id="postVoteLink" style="display:none; text-align:center; margin-top:2rem;">
-                <a href="sose26.html" class="btn-ghost">Was ist das hier eigentlich?</a>
+                <a href="sose26.html" class="button button-secondary">Was ist das hier eigentlich?</a>
             </div>
 
-            <p class="vote-notice">🔒 Eine Stimme pro Gerät · Live-Ergebnisse über Supabase</p>
+            <p class="vote-notice">Eine Stimme pro Gerät. Live-Ergebnisse über Supabase.</p>
         </div>
     </div>
-
-    <footer>
-        <div class="footer-bottom">
-            <span>© 2025 Analoger Aktivismus · BHT Berlin</span>
-            <div class="footer-bht">
-                <div class="footer-bht-badge">BHT BERLIN</div>
-                <div class="footer-bht-badge">TRANSFORMATION DESIGN</div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-    <script src="supabase.js"></script>
+</main>
+<footer class="site-footer">
+  <div class="frame footer-inner">
+    <div>
+      <a class="wordmark" href="./"><span class="wordmark-icon" aria-hidden="true">!</span> Analoger Aktivismus</a>
+      <p>Ein studentisches Projekt der Berliner Hochschule für Technik.</p>
+    </div>
+    <nav aria-label="Weiterführende Links">
+      <a href="https://www.bht-berlin.de/m-tdp">Transformation Design &amp; Print</a>
+      <a href="https://www.netzwerk-grossbeerenstrasse.de">Netzwerk Großbeerenstraße e. V.</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

@@ -1,0 +1,38 @@
+:root {
+  --cream: #f2ece1;
+  --cream-deep: #e9e0d0;
+  --paper: #fffaf3;
+  --ink: #2b211c;
+  --muted: #62534a;
+  --line: #cfc0ae;
+  --white: #fffdfb;
+  --title-pink: #df67a3;
+  --photo-shadow: #2b211c36;
+  --orange: #de5a27;
+  --pink: #e66fa8;
+  --pink-light: #ea9fc5;
+  --blue: #88c1d8;
+  --green: #cee1a7;
+  --heading: brevia, Nunito, "Arial Rounded MT Bold", system-ui, sans-serif;
+  --body: "Open Sans", system-ui, sans-serif;
+  --gutter: clamp(1.25rem, 4.8vw, 5rem);
+  --section-space: clamp(3.8rem, 8vw, 8rem);
+  color-scheme: light;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --grid-gap: var(--space-4);
+  --card-space: clamp(1.25rem, 2.6vw, 2rem);
+  --card-radius: .375rem;
+  --control-radius: .25rem;
+  --accent-rule: .375rem;
+  --ease-out: cubic-bezier(.18,.65,.24,1);
+  --dur-short: .18s;
+}
