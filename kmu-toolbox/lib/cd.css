@@ -1,0 +1,29 @@
+/* Gemeinsamer Stil der KMU-Meeting-Tools, passend zur Startseite (Dezember 2026).
+   Wird als letztes Stylesheet in Agendafindung, Begriffssammlung und Timer geladen.
+   Werkzeugfarbe pro Seite: <body style="--tool:…">. */
+:root{--head:"brevia","Brevia","Nunito","Arial Rounded MT Bold",system-ui,sans-serif;--tool:var(--orange)}
+h1,h2,h3,.bar,.code,.bigstat,.clock,.timer-clock,.ag .num,.ag .t,.tchip,.w,.p-q,.wait b,.empty b,.step b{font-family:var(--head);font-weight:900}
+
+/* Titelbalken wie auf der Startseite: 4 Grad geneigt */
+.bars{transform:rotate(-4deg)}
+
+/* Weiße Karten mit eckigen Kanten, ohne Rahmenfarben */
+.choice,.card,.joinbox,.timer,.store,.archive-card,.sheet .box,.mine-item,.shared-item,.pick-item,.pick label,.ag,.tchip,.p-ag > li,.phone-timer,.veto-ctrl,.pollbox,.joinmini,.vcard,.vbtn{border-radius:0}
+.timer,.phone-timer,.shared-list .shared-item{border-color:transparent}
+.timer{box-shadow:none}
+
+/* Kartentitel als schräger Farbbalken in der Werkzeugfarbe, links bündig mit der Karte */
+.choice{padding:28px 28px 26px;gap:14px}
+.choice h2{align-self:flex-start;background:var(--tool);color:var(--white);font-size:1.55rem;line-height:1.2;
+  margin:0 0 6px -28px;padding:.28em .7em .3em 28px;transform:rotate(-3.5deg);transform-origin:0 50%;
+  clip-path:polygon(0 12%,100% 0,100% 88%,0 100%)}
+
+/* Knöpfe wie auf der Startseite */
+.btn{border-radius:4px}
+.btn.ghost{box-shadow:inset 0 0 0 2px var(--ink)}
+
+/* Fußzeile der Startbildschirme: rosa Band wie auf der Startseite */
+#start .foot{background:var(--rosa);color:var(--white);margin:auto calc(50% - 50vw) -32px;padding:16px max(16px,calc(50vw - 474px));font-size:.85rem}
+#start .backlink{color:var(--ink)}
+#start .wrap{flex:1;display:flex;flex-direction:column}
+#start .choices{margin-bottom:40px}
